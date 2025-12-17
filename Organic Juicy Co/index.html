@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Organic Juicy Co.</title>
+    <link rel="stylesheet" href="reset.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1 class="logo">ORGANIC JUICY GO.</h1>
+            <nav class="header__nav">
+                <ul>
+                    <li><a href="#">HOME</a></li>
+                    <li><a href="#">ABOUT</a></li>
+                    <li><a href="#">PRODUCTS</a></li>
+                    <li><a href="#">LOCATION</a></li>
+                    <li><a href="#">CONTACT</a></li>
+                </ul>
+            </nav>
+
+            <button type="button" class="menu-icon">
+                <div class="menu-icon__line"></div>
+            </button>
+
+            <button class="search">
+                <svg class="search__icon" width="24" height="24" viewBox="0 0 19 19" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M19 17L13.846 11.846C14.7988 10.3979 15.1804 8.64774 14.917 6.93442C14.6535 5.22111 13.7637 3.66648 12.4199 2.57154C11.076 1.47659 9.37366 0.919227 7.64245 1.00735C5.91123 1.09547 4.27429 1.82281 3.04855 3.04855C1.82281 4.27429 1.09547 5.91123 1.00735 7.64245C0.919227 9.37366 1.47659 11.076 2.57154 12.4199C3.66648 13.7637 5.22111 14.6535 6.93442 14.917C8.64774 15.1804 10.3979 14.7988 11.846 13.846L17 19L19 17ZM2.99998 7.99998C2.99998 5.24298 5.24298 2.99998 7.99998 2.99998C10.757 2.99998 13 5.24298 13 7.99998C13 10.757 10.757 13 7.99998 13C5.24298 13 2.99998 10.757 2.99998 7.99998Z"/>
+                </svg>                    
+            </button>
+        </header>
+
+        <main class="main">
+            <div class="slider-arrows">
+                <div class="slider-arrows__items-wrapper">
+                    <img src="img/slider-arrows-1.jpg" alt="" class="slider-arrows__item">
+                    <img src="img/slider-arrows-2.jpg" alt="" class="slider-arrows__item">
+                    <img src="img/slider-arrows-3.jpg" alt="" class="slider-arrows__item">
+                    <img src="img/slider-arrows-4.jpg" alt="" class="slider-arrows__item">
+                </div>
+                <div class="slider-arrows__nav">
+                    <button class="slider-arrows__arrow slider-arrows__arrow--left"><</button>
+                    <button class="btn slider-arrows__btn">Start drinking</button>
+                    <button class="slider-arrows__arrow slider-arrows__arrow--right">></button>
+                </div>
+            </div>
+
+            <div class="slider-dots">
+                <div class="slider-dots__items-wrapper">
+                    <img src="img/slider-dots-1.jpg" alt="" class="slider-dots__item">
+                    <img src="img/slider-dots-2.jpg" alt="" class="slider-dots__item">
+                    <img src="img/slider-dots-3.jpg" alt="" class="slider-dots__item">
+                    <img src="img/slider-dots-4.jpg" alt="" class="slider-dots__item">
+                </div>
+                <div class="slider-dots__btn-wrapper">
+                    <button class="btn slider-dots__btn">Start drinking</button>
+                </div>
+
+                <div class="slider-dots__nav">
+                    <!-- <button class="slider-dots__nav-item"></button>
+                    <button class="slider-dots__nav-item slider-dots__nav-item--active"></button>
+                    <button class="slider-dots__nav-item"></button> -->
+                </div>
+            </div>
+
+            <article class="freshy common">
+                <h2 class="title">GO GREEN AND STAY <span>FRE&shy;SHY</span></h2>
+                <div class="common__desc">
+                    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Tempora, iste aut, inventore quae voluptatem quam accusantium ipsam vitae pariatur eius adipisci similique cupiditate! Dolores eos libero natus quos obcaecati id ipsam iste consequatur mollitia at alias voluptate sunt reiciendis tenetur quaerat eaque, sequi itaque. Perferendis nihil fugit reiciendis quae quisquam.</p>
+                </div>
+            </article>
+
+            <article class="healthy common common--col-rev">
+                <h2 class="title">WORRY LESS DRINK <span>HEA&shy;LTHY</span></h2>
+                <div class="common__desc">
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Iusto cupiditate sint amet, aut eaque id reiciendis itaque sed, perspiciatis quaerat unde excepturi maiores. Expedita ipsa placeat odio quis, magni aliquid?</p>
+                </div>
+            </article>
+
+            <article class="thirsty common common--row-rev">
+                <h2 class="title">ARE YOU SUMMER <span>THIR&shy;STY?</span></h2>
+                <div class="common__desc">
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Iusto cupiditate sint amet, aut eaque id reiciendis itaque sed, perspiciatis quaerat unde excepturi maiores. Expedita ipsa placeat odio quis, magni aliquid?</p>
+                </div>
+            </article>
+            
+            <div class="orange">
+                <img src="img/orange.jpg" alt="">
+                <div class="orange__btn-wrapper">
+                    <button class="btn orange__btn">Start drinking</button>
+                </div>
+                <div class="orange__nav">
+                    <a href="#" class="orange__arrow">
+                        <svg width="50" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path fill-rule="evenodd" clip-rule="evenodd" d="M1.00002 7.9999C1.00002 8.13251 1.0527 8.25968 1.14647 8.35345C1.24024 8.44722 1.36741 8.4999 1.50002 8.4999L13.293 8.4999L10.146 11.6459C10.0521 11.7398 9.99939 11.8671 9.99939 11.9999C9.99939 12.1327 10.0521 12.26 10.146 12.3539C10.2399 12.4478 10.3672 12.5005 10.5 12.5005C10.6328 12.5005 10.7601 12.4478 10.854 12.3539L14.854 8.3539C14.9006 8.30745 14.9375 8.25228 14.9627 8.19153C14.9879 8.13079 15.0009 8.06567 15.0009 7.9999C15.0009 7.93413 14.9879 7.86901 14.9627 7.80827C14.9375 7.74752 14.9006 7.69234 14.854 7.6459L10.854 3.6459C10.8075 3.59941 10.7523 3.56254 10.6916 3.53738C10.6309 3.51222 10.5658 3.49927 10.5 3.49927C10.3672 3.49927 10.2399 3.55201 10.146 3.6459C10.0521 3.73979 9.99939 3.86712 9.99939 3.9999C9.99939 4.13267 10.0521 4.26001 10.146 4.3539L13.293 7.4999L1.50002 7.4999C1.36741 7.4999 1.24024 7.55258 1.14647 7.64635C1.0527 7.74011 1.00002 7.86729 1.00002 7.9999Z" fill="white"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </main>
+
+        <div class="wrapper-down">
+            <footer class="footer">
+                <ul class="socials">
+                    <li><a href="#" class="socials__link"><img class="socials__icon" src="img/social-twitter.svg" alt=""></a></li>
+                    <li><a href="#" class="socials__link"><img class="socials__icon" src="img/social-facebook.svg" alt=""></a></li>
+                    <li><a href="#" class="socials__link"><img class="socials__icon" src="img/social-linkedin.svg" alt=""></a></li>
+                    <li><a href="#" class="socials__link"><img class="socials__icon" src="img/social-insta.svg" alt=""></a></li>
+                </ul>
+                <form action="#" class="form">
+                    <p class="form__title">Sign up<br> for a new new</p>
+                    <div class="form__row">
+                        <input type="text" class="form__input" placeholder="YOUR EMAIL">
+                        <button class="form__submit-btn" type="submit">Submit</button>
+                    </div>
+                </form>
+                <svg class="logo-img footer__logo " width="80" viewBox="0 0 368 370" version="1.1" xmlns="http://www.w3.org/2000/svg">
+                    <g id="#ffffffff">
+                    </g>
+                    <g id="#999999ff">
+                    <path opacity="1.00" d=" M 258.43 21.69 C 266.79 19.72 276.00 21.90 282.51 27.51 C 290.03 33.78 293.67 44.19 291.77 53.79 C 289.53 66.71 277.09 76.81 263.95 76.16 C 250.41 76.10 238.19 64.62 237.27 51.11 C 235.75 37.81 245.36 24.49 258.43 21.69 Z" />
+                    <path opacity="1.00" d=" M 120.52 131.68 C 132.65 130.23 145.25 132.89 155.67 139.31 C 167.88 146.69 176.99 159.00 180.45 172.85 C 183.95 186.58 181.98 201.65 174.86 213.93 C 167.17 227.50 153.45 237.50 138.14 240.55 C 124.64 243.33 110.09 240.88 98.36 233.59 C 85.25 225.66 75.76 212.02 72.96 196.95 C 70.20 182.71 73.25 167.42 81.49 155.46 C 90.27 142.40 104.87 133.44 120.52 131.68 Z" />
+                    <path opacity="1.00" d=" M 237.10 186.36 C 255.47 186.39 273.83 186.36 292.20 186.38 C 292.28 217.45 283.45 248.51 266.77 274.74 C 248.92 302.95 222.45 325.70 191.70 338.75 C 171.32 347.47 149.15 351.86 127.00 351.86 C 127.01 333.46 126.98 315.05 127.02 296.65 C 155.07 296.71 182.90 285.51 203.05 266.00 C 224.62 245.54 237.18 216.08 237.10 186.36 Z" />
+                    </g>
+                </svg>
+                <p class="copy">© 2017. All rights reserved.</p>
+            </footer>
+
+            <article class="sidebar common">
+                <h2 class="title">NOW TRY OUT OUR <span>JUI&shy;SY</span></h2>
+                <div class="common__desc">
+                    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Neque rerum vero libero commodi. Tempora, sequi. Dignissimos amet magni possimus aperiam saepe ipsa dicta eius ullam.</p>
+                    <button class="btn btn--rounded">More</button>
+                </div>
+            </article>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
